@@ -87,6 +87,7 @@ include __DIR__ . '/../includes/header.php';
   <li><b>Flow indication</b>Handle position shows flow direction at a glance.</li>
  </ul>
 </div></section>
+<section class="section"><div class="wrap"><div class="section-head"><h2 id="mini-ball-valve">Mini ball valve with thumb handle</h2><p class="muted">A compact stainless steel ball valve for quick quarter-turn shut-off in tight instrument installations.</p></div><div class="table-wrap"><table><thead><tr><th>Option</th><th>Body</th><th>Notes</th><th><span class='small'>Quote</span></th></tr></thead><tbody><tr><th scope='row'>Mini ball valve, thumb handle</th><td>Stainless steel</td><td>Quarter-turn, thumb-operated; sizes and ends to suit your line</td><td><button class="add" data-series="Ball valves" data-part="On request" data-desc="Mini ball valve, thumb handle, Stainless steel">Add to quote</button></td></tr></tbody></table></div></div></section>
 <?php $faqAlt = true; $faqs = [
  ['What pressure ratings are available for instrument ball valves?',
   '3,000 psi (round body, two-piece), 6,000 psi (most series) and 10,000 psi (10,000 psi hex body and heavy-duty hydraulic series). Seats can limit the rating: with PTFE seats, instrument ball valves are limited to 1,500 psig.'],
