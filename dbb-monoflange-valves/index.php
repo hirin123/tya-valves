@@ -13,6 +13,7 @@ include __DIR__ . '/../includes/header.php';
  <div>
   <h2>Overview</h2>
   <p class="lede">A one-piece integral forging that replaces a conventional flange, primary isolating valve and instrument valve — with fewer leak paths, lower installed cost and less weight. Ball valve block and bleed assemblies and needle or OS&amp;Y monoflanges, in single block, block and bleed and double block and bleed configurations.</p>
+  <p>Choosing between a monoflange and a built-up valve assembly? Read our guide: <a href="https://tyallc.com/monoflange-vs-conventional-dbb-valve-assembly/">monoflange vs conventional DBB valve assembly</a>.</p>
  </div>
  <aside class="ov-panel">
   <p class="ov-label">Best for</p>
