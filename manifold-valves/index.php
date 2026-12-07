@@ -13,6 +13,7 @@ include __DIR__ . '/../includes/header.php';
  <div>
   <h2>Overview</h2>
   <p class="lede">TYA valve manifolds control, measure, isolate, equalize, calibrate, drain, vent or differentiate the pressure of liquids and gases. Precision machined, they combine instrument isolation with bleed / vent and test facilities in one unit — cutting installation cost and improving safety.</p>
+  <p>Isolating at the process flange as well? See <a href="https://tyallc.com/monoflange-vs-conventional-dbb-valve-assembly/">monoflange vs conventional DBB valve assembly</a> to choose the primary isolation.</p>
   <ul class="feat-grid">
    <li><b>Isolate and equalize</b>Instrument isolation and equalizing in one block</li>
    <li><b>Bleed, vent and test</b>Drain, vent and calibration facilities built in</li>
